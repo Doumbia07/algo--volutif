@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Évolutif – Algorithmique et Complexité</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;600&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <header>
+        <h1>📒 Portfolio Évolutif</h1>
+        <p class="subtitle">UE : Algorithmique et Complexité</p>
+    </header>
+
+    <nav>
+        <div class="tab-container">
+            <button class="tab active" onclick="showLesson(0)">Leçon 01<br>Preuve et Complexité</button>
+            <button class="tab" onclick="showLesson(1)">Leçon 02<br>Algorithmes de Tri</button>
+            <button class="tab" onclick="showLesson(2)">Leçon 03<br>Structures Séquentielles</button>
+            <button class="tab" onclick="showLesson(3)">Leçon 04<br>Structures Hiérarchiques</button>
+            <button class="tab" onclick="showLesson(4)">Leçon 05<br>Table de Hachage</button>
+            <button class="tab" onclick="showLesson(5)">Leçon 06<br>Graphe</button>
+            <button class="tab" onclick="showLesson(6)">Leçon 07<br>Techniques Classiques</button>
+            <button class="tab" onclick="showLesson(7)">Leçon 08<br>Techniques Approchées</button>
+            <button class="tab" onclick="showLesson(8)">📊<br>Bilan Global</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Leçon 01 -->
+        <div class="lesson-content active">
+            <h2 class="lesson-title">Leçon 01 : Preuve et Complexité algorithmique</h2>
+            
+            <div class="section">
+                <h3 class="section-title">Journal d'apprentissage réflexif</h3>
+                <div class="section-content">
+                    <p>Cette semaine, j'ai appris ce qu'est la complexité algorithmique et pourquoi elle est essentielle pour évaluer l'efficacité d'un algorithme. J'ai découvert la notation Big O et son utilité pour comparer différents algorithmes. Au début, j'avais des difficultés à distinguer les différentes notations comme O(n), O(n²) et O(log n). Les exemples pratiques m'ont beaucoup aidé à mieux comprendre. J'ai aussi trouvé la notion de preuve algorithmique un peu abstraite. Malgré cela, je me sens plus confiant qu'au début.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Synthèse personnelle des concepts clés</h3>
+                <div class="section-content">
+                    <p>La complexité algorithmique permet de mesurer le temps ou l'espace nécessaire à l'exécution d'un algorithme. La notation Big O décrit le comportement de l'algorithme lorsque la taille des données augmente. Une preuve algorithmique sert à démontrer la validité ou la performance d'un algorithme de manière rigoureuse.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Application pratique dans mon contexte</h3>
+                <div class="section-content">
+                    <p>Dans mes projets de programmation, je peux utiliser la complexité algorithmique pour choisir des algorithmes plus rapides et plus efficaces, surtout lorsque les données deviennent volumineuses. Cela m'aide à améliorer les performances de mes applications.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Auto-évaluation et méta-cognition</h3>
+                <div class="evaluation-grid">
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je maîtrise bien</div>
+                        <div class="eval-text">La notion de Big O et les exemples simples de complexité.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je dois améliorer</div>
+                        <div class="eval-text">La compréhension des preuves formelles.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Stratégie pour progresser</div>
+                        <div class="eval-text">Refaire les exercices et lire des exemples supplémentaires.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leçon 02 -->
+        <div class="lesson-content">
+            <h2 class="lesson-title">Leçon 02 : Algorithmes de Tri</h2>
+            
+            <div class="section">
+                <h3 class="section-title">Journal d'apprentissage réflexif</h3>
+                <div class="section-content">
+                    <p>J'ai appris plusieurs algorithmes de tri comme le tri à bulles, le tri par insertion et le tri rapide. J'ai compris que tous les tris ne se valent pas en termes de performance. Certains sont simples à comprendre mais inefficaces pour de grandes données. J'ai eu un peu de mal à suivre le fonctionnement du tri rapide au début. Avec la pratique, cela est devenu plus clair. Cette leçon m'a beaucoup intéressé.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Synthèse personnelle des concepts clés</h3>
+                <div class="section-content">
+                    <p>Les algorithmes de tri permettent d'organiser les données selon un ordre précis. Chaque algorithme a une complexité différente. Par exemple, le tri à bulles est en O(n²) tandis que MergeSort est en O(n log n). Le choix du tri dépend de la taille des données et du contexte.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Application pratique dans mon contexte</h3>
+                <div class="section-content">
+                    <p>Dans une application de gestion de notes ou de produits, utiliser un algorithme de tri efficace permet d'afficher rapidement les informations à l'utilisateur.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Auto-évaluation et méta-cognition</h3>
+                <div class="evaluation-grid">
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je maîtrise bien</div>
+                        <div class="eval-text">Le tri à bulles et le tri par insertion.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je dois améliorer</div>
+                        <div class="eval-text">Le tri rapide et MergeSort.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Stratégie pour progresser</div>
+                        <div class="eval-text">Implémenter chaque algorithme et comparer leurs performances.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leçon 03 -->
+        <div class="lesson-content">
+            <h2 class="lesson-title">Leçon 03 : Structures de données séquentielles de base</h2>
+            
+            <div class="section">
+                <h3 class="section-title">Journal d'apprentissage réflexif</h3>
+                <div class="section-content">
+                    <p>Cette leçon m'a permis de comprendre les tableaux, les listes et les piles. J'ai appris comment les données sont stockées et manipulées en mémoire. J'ai trouvé les piles et les files intéressantes mais un peu complexes au début. Les exemples concrets m'ont aidé à mieux assimiler. Je commence à voir leur utilité dans les programmes réels.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Synthèse personnelle des concepts clés</h3>
+                <div class="section-content">
+                    <p>Les structures de données séquentielles permettent de stocker les données de manière ordonnée. Les tableaux ont une taille fixe, tandis que les listes sont plus flexibles. Les piles fonctionnent selon le principe LIFO et les files selon FIFO.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Application pratique dans mon contexte</h3>
+                <div class="section-content">
+                    <p>Les piles peuvent être utilisées pour gérer l'historique de navigation et les files pour la gestion des tâches ou des impressions.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Auto-évaluation et méta-cognition</h3>
+                <div class="evaluation-grid">
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je maîtrise bien</div>
+                        <div class="eval-text">Tableaux et listes.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je dois améliorer</div>
+                        <div class="eval-text">Piles et files.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Stratégie pour progresser</div>
+                        <div class="eval-text">Faire des exercices pratiques et des mini-projets.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leçon 04 -->
+        <div class="lesson-content">
+            <h2 class="lesson-title">Leçon 04 : Structures de données hiérarchiques</h2>
+            
+            <div class="section">
+                <h3 class="section-title">Journal d'apprentissage réflexif</h3>
+                <div class="section-content">
+                    <p>J'ai découvert les arbres et leur fonctionnement hiérarchique. Au début, j'avais du mal à comprendre les parcours d'arbres. Les schémas m'ont beaucoup aidé. Cette leçon demande plus de concentration mais elle est très enrichissante.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Synthèse personnelle des concepts clés</h3>
+                <div class="section-content">
+                    <p>Les structures hiérarchiques comme les arbres permettent d'organiser les données sous forme de parent et enfants. Les arbres binaires sont très utilisés pour la recherche et le tri.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Application pratique dans mon contexte</h3>
+                <div class="section-content">
+                    <p>Les arbres peuvent être utilisés pour représenter des menus, des dossiers ou des structures organisationnelles.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Auto-évaluation et méta-cognition</h3>
+                <div class="evaluation-grid">
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je maîtrise bien</div>
+                        <div class="eval-text">La structure générale des arbres.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je dois améliorer</div>
+                        <div class="eval-text">Les parcours (préordre, inordre, postordre).</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Stratégie pour progresser</div>
+                        <div class="eval-text">Dessiner les arbres et pratiquer les parcours.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leçon 05 -->
+        <div class="lesson-content">
+            <h2 class="lesson-title">Leçon 05 : Table de hachage</h2>
+            
+            <div class="section">
+                <h3 class="section-title">Journal d'apprentissage réflexif</h3>
+                <div class="section-content">
+                    <p>Cette leçon m'a montré comment accéder rapidement aux données. J'ai compris l'importance des fonctions de hachage. Les collisions étaient difficiles à comprendre au début. Avec les exemples, j'ai mieux assimilé le concept.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Synthèse personnelle des concepts clés</h3>
+                <div class="section-content">
+                    <p>Les tables de hachage permettent un accès rapide aux données grâce à une clé. Elles offrent en moyenne une complexité proche de O(1). Les collisions doivent être gérées correctement.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Application pratique dans mon contexte</h3>
+                <div class="section-content">
+                    <p>Elles sont utiles pour gérer des comptes utilisateurs, des sessions ou des dictionnaires de données.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Auto-évaluation et méta-cognition</h3>
+                <div class="evaluation-grid">
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je maîtrise bien</div>
+                        <div class="eval-text">Le principe du hachage.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je dois améliorer</div>
+                        <div class="eval-text">La gestion des collisions.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Stratégie pour progresser</div>
+                        <div class="eval-text">Coder une table de hachage simple.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leçon 06 -->
+        <div class="lesson-content">
+            <h2 class="lesson-title">Leçon 06 : Graphe</h2>
+            
+            <div class="section">
+                <h3 class="section-title">Journal d'apprentissage réflexif</h3>
+                <div class="section-content">
+                    <p>Les graphes m'ont paru complexes au début. J'ai appris les notions de sommets et d'arêtes. Les parcours BFS et DFS demandent de la pratique. Petit à petit, je comprends mieux leur logique.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Synthèse personnelle des concepts clés</h3>
+                <div class="section-content">
+                    <p>Un graphe est une structure composée de nœuds et de connexions. Il peut être orienté ou non. Les graphes servent à modéliser des relations complexes.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Application pratique dans mon contexte</h3>
+                <div class="section-content">
+                    <p>Les graphes peuvent représenter des réseaux sociaux, des itinéraires ou des relations entre utilisateurs.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Auto-évaluation et méta-cognition</h3>
+                <div class="evaluation-grid">
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je maîtrise bien</div>
+                        <div class="eval-text">La définition des graphes.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je dois améliorer</div>
+                        <div class="eval-text">Les algorithmes de parcours.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Stratégie pour progresser</div>
+                        <div class="eval-text">Résoudre des exercices de graphes.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leçon 07 -->
+        <div class="lesson-content">
+            <h2 class="lesson-title">Leçon 07 : Techniques classiques de conception d'algorithmes</h2>
+            
+            <div class="section">
+                <h3 class="section-title">Journal d'apprentissage réflexif</h3>
+                <div class="section-content">
+                    <p>J'ai appris différentes techniques comme diviser pour régner et la programmation dynamique. Certaines méthodes demandent beaucoup de réflexion. J'ai trouvé les exemples très utiles pour comprendre.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Synthèse personnelle des concepts clés</h3>
+                <div class="section-content">
+                    <p>Ces techniques permettent de résoudre efficacement des problèmes complexes. Diviser pour régner consiste à décomposer un problème en sous-problèmes.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Application pratique dans mon contexte</h3>
+                <div class="section-content">
+                    <p>Elles peuvent être utilisées pour optimiser des calculs ou résoudre des problèmes complexes en informatique.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Auto-évaluation et méta-cognition</h3>
+                <div class="evaluation-grid">
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je maîtrise bien</div>
+                        <div class="eval-text">Le principe général des techniques.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je dois améliorer</div>
+                        <div class="eval-text">La programmation dynamique.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Stratégie pour progresser</div>
+                        <div class="eval-text">Pratiquer avec des problèmes concrets.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leçon 08 -->
+        <div class="lesson-content">
+            <h2 class="lesson-title">Leçon 08 : Techniques de conception d'algorithmes approchées</h2>
+            
+            <div class="section">
+                <h3 class="section-title">Journal d'apprentissage réflexif</h3>
+                <div class="section-content">
+                    <p>Cette leçon m'a montré qu'on ne cherche pas toujours une solution parfaite. J'ai compris l'intérêt des algorithmes approchés. Le concept était nouveau pour moi mais intéressant.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Synthèse personnelle des concepts clés</h3>
+                <div class="section-content">
+                    <p>Les algorithmes approchés fournissent des solutions proches de l'optimum en un temps raisonnable. Ils sont utiles pour les problèmes complexes.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Application pratique dans mon contexte</h3>
+                <div class="section-content">
+                    <p>Ils peuvent être utilisés pour l'optimisation, la logistique ou la planification.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Auto-évaluation et méta-cognition</h3>
+                <div class="evaluation-grid">
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je maîtrise bien</div>
+                        <div class="eval-text">Le principe des algorithmes approchés.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Ce que je dois améliorer</div>
+                        <div class="eval-text">Leur mise en œuvre.</div>
+                    </div>
+                    <div class="eval-item">
+                        <div class="eval-label">Stratégie pour progresser</div>
+                        <div class="eval-text">Étudier des cas pratiques et des exemples réels.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BILAN GLOBAL -->
+        <div class="lesson-content">
+            <div class="bilan-header">
+                <h2>📊 Bilan Global du Portfolio</h2>
+                <p>Rétrospective et Perspectives d'Avenir</p>
+            </div>
+
+            <div class="bilan-section">
+                <h3>Vue d'ensemble de mon parcours</h3>
+                <div class="section-content">
+                    <p>Ce portfolio retrace mon voyage d'apprentissage à travers les concepts fondamentaux de l'algorithmique et de la complexité. Au fil de ces huit leçons, j'ai progressivement construit une compréhension solide des structures de données, des algorithmes de tri, et des techniques de conception algorithmique. Ce parcours m'a permis de passer d'une vision théorique à une approche pratique et applicable.</p>
+                </div>
+            </div>
+
+            <div class="bilan-section">
+                <h3>Compétences acquises</h3>
+                <div class="bilan-grid">
+                    <div class="bilan-card">
+                        <h4>Analyse algorithmique</h4>
+                        <ul>
+                            <li>Maîtrise de la notation Big O</li>
+                            <li>Évaluation de la complexité temporelle et spatiale</li>
+                            <li>Comparaison d'algorithmes</li>
+                            <li>Choix d'algorithmes adaptés au contexte</li>
+                        </ul>
+                    </div>
+                    <div class="bilan-card">
+                        <h4>Structures de données</h4>
+                        <ul>
+                            <li>Tableaux, listes, piles et files</li>
+                            <li>Arbres et structures hiérarchiques</li>
+                            <li>Tables de hachage</li>
+                            <li>Graphes et leurs parcours</li>
+                        </ul>
+                    </div>
+                    <div class="bilan-card">
+                        <h4>Algorithmes de tri</h4>
+                        <ul>
+                            <li>Tri à bulles et tri par insertion</li>
+                            <li>Compréhension du tri rapide</li>
+                            <li>Analyse de MergeSort</li>
+                            <li>Sélection selon les besoins</li>
+                        </ul>
+                    </div>
+                    <div class="bilan-card">
+                        <h4>Techniques avancées</h4>
+                        <ul>
+                            <li>Diviser pour régner</li>
+                            <li>Programmation dynamique (en cours)</li>
+                            <li>Algorithmes approchés</li>
+                            <li>Optimisation de solutions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bilan-section">
+                <h3>Évolution et progression</h3>
+                <div class="highlight-box">
+                    <p><strong>Points de départ :</strong> Au début de ce parcours, les notations mathématiques et les preuves formelles me semblaient abstraites et difficiles d'accès. La différenciation entre les différentes complexités était floue.</p>
+                    <p><strong>Progression réalisée :</strong> Grâce aux exemples pratiques et aux exercices répétés, j'ai développé une intuition pour évaluer la complexité d'un algorithme. Je suis maintenant capable d'identifier les situations où privilégier un algorithme plutôt qu'un autre.</p>
+                    <p><strong>Compétences consolidées :</strong> Les structures de données séquentielles et les algorithmes de tri simples sont désormais bien maîtrisés. Je peux les implémenter et expliquer leur fonctionnement avec confiance.</p>
+                </div>
+            </div>
+
+            <div class="bilan-section">
+                <h3>Défis rencontrés et dépassés</h3>
+                <div class="section-content">
+                    <p><strong>Difficultés principales :</strong></p>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent); font-weight: bold;">▸</span>
+                            Les preuves formelles et la rigueur mathématique
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent); font-weight: bold;">▸</span>
+                            La compréhension des algorithmes récursifs complexes
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent); font-weight: bold;">▸</span>
+                            Les parcours d'arbres et de graphes
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent); font-weight: bold;">▸</span>
+                            La gestion des collisions dans les tables de hachage
+                        </li>
+                    </ul>
+                    <p style="margin-top: 1.5rem;"><strong>Stratégies de réussite :</strong> La pratique régulière, le dessin de schémas, et l'implémentation concrète des algorithmes ont été mes meilleurs alliés. Chaque difficulté surmontée a renforcé ma confiance et ma compréhension.</p>
+                </div>
+            </div>
+
+            <div class="bilan-section">
+                <h3>Applications concrètes et projets futurs</h3>
+                <div class="section-content">
+                    <p>Les connaissances acquises trouvent déjà des applications dans mes projets personnels et académiques. Je peux maintenant optimiser mes codes, choisir les bonnes structures de données, et améliorer significativement les performances de mes applications.</p>
+                    <p><strong>Projets envisagés :</strong></p>
+                    <ul style="list-style: none; padding-left: 0; margin-top: 1rem;">
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-2); font-weight: bold;">▸</span>
+                            Développer une application de gestion utilisant des tables de hachage pour optimiser les recherches
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-2); font-weight: bold;">▸</span>
+                            Implémenter un système de recommandation basé sur des graphes
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-2); font-weight: bold;">▸</span>
+                            Créer des visualisations interactives d'algorithmes de tri
+                        </li>
+                        <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent-2); font-weight: bold;">▸</span>
+                            Résoudre des problèmes d'optimisation avec la programmation dynamique
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bilan-section">
+                <h3>Objectifs de progression continue</h3>
+                <div class="bilan-grid">
+                    <div class="bilan-card" style="border-left-color: var(--accent-2);">
+                        <h4>Court terme</h4>
+                        <ul>
+                            <li>Approfondir la programmation dynamique</li>
+                            <li>Maîtriser les parcours de graphes (BFS/DFS)</li>
+                            <li>Pratiquer les preuves formelles</li>
+                        </ul>
+                    </div>
+                    <div class="bilan-card" style="border-left-color: var(--accent-2);">
+                        <h4>Moyen terme</h4>
+                        <ul>
+                            <li>Étudier les algorithmes de graphes avancés</li>
+                            <li>Explorer les structures de données avancées</li>
+                            <li>Participer à des compétitions de programmation</li>
+                        </ul>
+                    </div>
+                    <div class="bilan-card" style="border-left-color: var(--accent-2);">
+                        <h4>Long terme</h4>
+                        <ul>
+                            <li>Contribuer à des projets open source</li>
+                            <li>Développer une expertise en optimisation</li>
+                            <li>Appliquer ces connaissances dans des projets professionnels</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bilan-section">
+                <h3>Réflexion métacognitive</h3>
+                <div class="highlight-box" style="background: linear-gradient(135deg, rgba(0, 78, 137, 0.1) 0%, rgba(255, 107, 53, 0.05) 100%); border-color: var(--accent-2);">
+                    <p>Ce portfolio n'est pas seulement un recueil de connaissances techniques, mais aussi le témoignage d'une évolution dans ma façon d'apprendre. J'ai appris à identifier mes difficultés, à mettre en place des stratégies pour les surmonter, et à célébrer mes progrès. La pratique réflexive m'a permis de mieux comprendre mon propre processus d'apprentissage.</p>
+                    <p><strong>Leçon la plus importante :</strong> La persévérance et la pratique régulière sont essentielles. Chaque concept difficile devient accessible avec du temps et de l'effort. L'échec n'est pas une fin, mais une étape vers la maîtrise.</p>
+                    <p><strong>Message pour mon futur moi :</strong> Continue à pratiquer, à poser des questions, et à chercher des applications concrètes. L'algorithmique est un domaine vaste et passionnant qui ouvre de nombreuses portes. Reste curieux et n'aie pas peur des défis.</p>
+                </div>
+            </div>
+
+            <div class="bilan-section" style="text-align: center; padding: 4rem 3rem;">
+                <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--primary); margin-bottom: 1.5rem;">Conclusion</h3>
+                <div class="section-content">
+                    <p style="font-size: 1.15rem; line-height: 1.8; max-width: 700px; margin: 0 auto;">
+                        Ce portfolio évolutif représente bien plus qu'un simple travail académique. C'est le reflet de mon engagement, de ma progression, et de ma passion grandissante pour l'algorithmique et la résolution de problèmes. Les fondations sont solides, et je suis maintenant prêt à construire dessus pour relever de nouveaux défis et atteindre de nouveaux sommets dans mon parcours informatique.
+                    </p>
+                    <p style="margin-top: 2rem; font-family: 'IBM Plex Mono', monospace; color: var(--accent); font-weight: 600;">
+                        L'apprentissage continue... 🚀
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Portfolio Évolutif – UE : Algorithmique et Complexité<br>
+        Un voyage d'apprentissage réflexif
+    </footer>
+</body>
+</html>

@@ -1,0 +1,459 @@
+:root {
+  --primary: #0a0e27;
+  --secondary: #f4f1ea;
+  --accent: #ff6b35;
+  --accent-2: #004e89;
+  --text: #2c2c2c;
+  --text-light: #6b6b6b;
+  --border: #d4cfc4;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Source Sans 3", sans-serif;
+  background: var(--secondary);
+  color: var(--text);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* Header Section */
+header {
+  background: var(--primary);
+  color: var(--secondary);
+  padding: 3rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(255, 107, 53, 0.03) 10px,
+    rgba(255, 107, 53, 0.03) 20px
+  );
+  animation: slide 20s linear infinite;
+}
+
+@keyframes slide {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(50px, 50px);
+  }
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+  position: relative;
+  z-index: 1;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  opacity: 0.9;
+  position: relative;
+  z-index: 1;
+  color: var(--accent);
+}
+
+/* Navigation Tabs */
+nav {
+  background: white;
+  border-bottom: 3px solid var(--primary);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.tab-container {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) var(--border);
+}
+
+.tab-container::-webkit-scrollbar {
+  height: 4px;
+}
+
+.tab-container::-webkit-scrollbar-track {
+  background: var(--border);
+}
+
+.tab-container::-webkit-scrollbar-thumb {
+  background: var(--accent);
+}
+
+.tab {
+  flex: 1;
+  min-width: 180px;
+  padding: 1.2rem 1.5rem;
+  background: white;
+  border: none;
+  border-right: 1px solid var(--border);
+  cursor: pointer;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  color: var(--text);
+  text-align: left;
+}
+
+.tab::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: var(--accent);
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tab:hover {
+  background: #fafafa;
+  color: var(--accent);
+}
+
+.tab.active {
+  background: var(--primary);
+  color: var(--secondary);
+}
+
+.tab.active::before {
+  width: 100%;
+}
+
+/* Content Area */
+main {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.lesson-content {
+  display: none;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.lesson-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.lesson-title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 2rem;
+  border-left: 6px solid var(--accent);
+  padding-left: 1.5rem;
+}
+
+.section {
+  background: white;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  border-radius: 2px;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.08),
+    0 8px 24px rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--accent), var(--accent-2));
+}
+
+.section-title {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent-2);
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.section-title::before {
+  content: "";
+  width: 30px;
+  height: 2px;
+  background: var(--accent);
+}
+
+.section-content {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text);
+}
+
+.section-content p {
+  margin-bottom: 1rem;
+}
+
+/* Auto-évaluation styling */
+.evaluation-grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.eval-item {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  border-left: 4px solid var(--accent-2);
+  border-radius: 2px;
+}
+
+.eval-label {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-2);
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.5px;
+}
+
+.eval-text {
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Bilan Page Styling */
+.bilan-header {
+  text-align: center;
+  padding: 3rem 0;
+  border-bottom: 3px solid var(--accent);
+  margin-bottom: 3rem;
+}
+
+.bilan-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.bilan-header p {
+  font-family: "IBM Plex Mono", monospace;
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+
+.bilan-section {
+  background: white;
+  padding: 3rem;
+  margin-bottom: 2.5rem;
+  border-radius: 2px;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.08),
+    0 12px 32px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.bilan-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    var(--accent),
+    var(--accent-2),
+    var(--primary)
+  );
+}
+
+.bilan-section h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.bilan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.bilan-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  padding: 2rem;
+  border-radius: 4px;
+  border-left: 4px solid var(--accent);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.bilan-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.bilan-card h4 {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 1rem;
+  color: var(--accent-2);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bilan-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.bilan-card li {
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.bilan-card li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.highlight-box {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 107, 53, 0.1) 0%,
+    rgba(0, 78, 137, 0.05) 100%
+  );
+  border: 2px solid var(--accent);
+  padding: 2rem;
+  border-radius: 4px;
+  margin: 2rem 0;
+}
+
+.highlight-box p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.highlight-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header {
+    padding: 2rem 1rem;
+  }
+
+  .tab {
+    min-width: 160px;
+    padding: 1rem;
+    font-size: 0.75rem;
+  }
+
+  main {
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+
+  .section,
+  .bilan-section {
+    padding: 1.5rem;
+  }
+
+  .lesson-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .bilan-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .tab {
+    min-width: 140px;
+  }
+
+  .section-title {
+    font-size: 0.95rem;
+  }
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: var(--primary);
+  color: var(--secondary);
+  margin-top: 4rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.9rem;
+}
+
+footer::before {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--accent);
+  margin: 0 auto 1.5rem;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Portfolio Évolutif - Algorithmique et Complexité</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+ <!-- Leçon 1 -->
+        <div id="lecon1" class="tab-content active">
+            <h1>Leçon 1 - Introduction à l'Algorithmique</h1>
+            
+            <div class="section">
+                <h2>1. Journal d'apprentissage réflexif</h2>
+                <div class="example">
+                    <strong>Exemple :</strong> « J'ai découvert la notation Big O. Au début, j'ai eu du mal à différencier O(n) et O(log n), mais les exercices m'ont aidé. Mon défi reste de comprendre la preuve par induction. »
+                </div>
+                <textarea id="journal1" placeholder="Décrivez en 5-10 lignes ce que vous avez appris cette semaine, vos réussites, vos difficultés et vos ressentis..."></textarea>
+            </div>
+
+            <div class="section">
+                <h2>2. Synthèse personnelle des concepts clés</h2>
+                <div class="example">
+                    <strong>Exemple :</strong> « La complexité algorithmique mesure l'efficacité d'un algorithme. O(n²) correspond à une croissance quadratique, ce qui devient vite inefficace pour de grands ensembles de données. »
+                </div>
+                <textarea id="synthese1" placeholder="Écrivez un résumé clair, avec vos propres mots, des notions principales abordées dans la leçon..."></textarea>
+            </div>
+
+            <div class="section">
+                <h2>3. Application pratique dans mon contexte</h2>
+                <div class="example">
+                    <strong>Exemple :</strong> « Dans mon projet de gestion d'étudiants, j'ai remplacé un tri à bulles (O(n²)) par MergeSort (O(n log n)), ce qui a rendu le programme plus rapide. »
+                </div>
+                <textarea id="application1" placeholder="Expliquez comment vous pourriez appliquer ces concepts à un problème réel..."></textarea>
+            </div>
+
+            <div class="section">
+                <h2>4. Auto-évaluation et méta-cognition</h2>
+                <div class="auto-eval">
+                    <div>
+                        <h3>Ce que je maîtrise bien :</h3>
+                        <input type="text" id="maitrise1" placeholder="Indiquez ce que vous maîtrisez bien...">
+                    </div>
+                    <div>
+                        <h3>Ce que je dois améliorer :</h3>
+                        <input type="text" id="ameliorer1" placeholder="Indiquez ce que vous devez améliorer...">
+                    </div>
+                    <div>
+                        <h3>Stratégie pour progresser :</h3>
+                        <input type="text" id="strategie1" placeholder="Décrivez votre stratégie pour progresser...">
+                    </div>
+                </div>
+            </div>
+
+            <button class="save-btn" onclick="saveLesson('lecon1')">💾 Sauvegarder la Leçon 1</button>
+            <div id="saved1" class="saved-message">✓ Leçon 1 sauvegardée avec succès !</div>
+        </div>
+</body>
+</html>
